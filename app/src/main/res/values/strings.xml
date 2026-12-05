@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SeaBank Bypass</string>
+    <string name="app_desc">Bypass SPS risk detection (root/emulator/debug/hook/risky app) for SeaBank.</string>
+</resources>
