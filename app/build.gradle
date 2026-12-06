@@ -16,7 +16,7 @@ android {
         variant.resValue "string", "app_version", variant.versionName
         variant.outputs.all { output ->
             if (variant.buildType.name == 'release') {
-                outputFileName = "SeaBankBypass_${defaultConfig.versionName}.apk"
+                outputFileName = "SeaBankRiskBypass_${defaultConfig.versionName}.apk"
             }
         }
     }

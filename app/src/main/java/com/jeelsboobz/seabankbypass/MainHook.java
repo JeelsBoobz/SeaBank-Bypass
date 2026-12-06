@@ -20,7 +20,7 @@ public class MainHook implements IXposedHookLoadPackage {
         try {
             BypassHooks.install(lpparam.classLoader);
         } catch (Throwable t) {
-            XposedBridge.log("[SeaBankBypass] install failed: " + t);
+            XposedBridge.log("[SeaBankRiskBypass] install failed: " + t);
             XposedBridge.log(t);
         }
     }
